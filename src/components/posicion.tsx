@@ -5,7 +5,7 @@ interface Props {
   palabra: string;
 }
 
-const FindPosition: React.FC<Props> = ({ texto, palabra }) => {
+const BusquedaPosicion: React.FC<Props> = ({ texto, palabra }) => {
   const palabras = texto.replace(/[.,]/g, "").split(" ");
 
   const posiciones = palabras
@@ -22,4 +22,4 @@ const FindPosition: React.FC<Props> = ({ texto, palabra }) => {
   );
 };
 
-export default FindPosition;
+export default BusquedaPosicion;

@@ -6,7 +6,7 @@ interface Props {
   onFound: (found: boolean) => void;
 }
 
-const BinarySearchResult: React.FC<Props> = ({ texto, palabra, onFound }) => {
+const BusquedaBinaria: React.FC<Props> = ({ texto, palabra, onFound }) => {
 
   const palabras = texto.replace(/[.,]/g, "").split(" ");
   const ordenadas = palabras.slice().sort();
@@ -42,4 +42,4 @@ const BinarySearchResult: React.FC<Props> = ({ texto, palabra, onFound }) => {
   );
 };
 
-export default BinarySearchResult;
+export default BusquedaBinaria;
